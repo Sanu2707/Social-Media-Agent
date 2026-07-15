@@ -1,13 +1,9 @@
-function App() {
-  return (
-    <div style={{ padding: "40px", fontFamily: "Arial" }}>
-      <h1>🚀 Social Media Agent</h1>
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
 
-      <p>
-        Generate LinkedIn and Twitter posts from any article URL.
-      </p>
-    </div>
-  );
-}
-
-export default App;
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
