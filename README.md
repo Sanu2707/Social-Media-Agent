@@ -248,25 +248,6 @@ GET /api/publications
 
 ---
 
-# Screenshots
-
-You can add screenshots here.
-
-```
-docs/screenshots/
-```
-
-Example:
-
-- Login Page
-- Dashboard
-- AI Assistant
-- Draft Management
-- Analytics
-- Scheduling
-
----
-
 # Future Improvements
 
 - LinkedIn API Integration
@@ -284,7 +265,6 @@ Example:
 **Sanika Gajarishi**
 
 - GitHub: https://github.com/Sanu2707
-- LinkedIn: *(Add your LinkedIn profile URL here)*
 
 ---
 
