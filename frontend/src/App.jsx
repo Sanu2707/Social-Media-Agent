@@ -1,30 +1,69 @@
-import { useEffect, useState } from "react";
-import api from "./services/api";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
+import Home from "./pages/Home";
+import Drafts from "./pages/Drafts";
+import DraftEditor from "./pages/DraftEditor";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Calendar from "./pages/Calendar";
+import ProtectedRoute from "./components/auth/ProtectedRoute";
+import Dashboard from "./pages/Dashboard";
 function App() {
-  const [message, setMessage] = useState("Loading...");
-
-  useEffect(() => {
-    api
-      .get("/api/health")
-      .then((response) => {
-        setMessage(response.data.message);
-      })
-      .catch(() => {
-        setMessage("Backend Not Connected");
-      });
-  }, []);
-
   return (
-    <div
-      style={{
-        padding: "40px",
-        fontFamily: "Arial",
-      }}
-    >
-      <h1>🚀 Social Media Agent</h1>
-      <h2>{message}</h2>
-    </div>
+    <BrowserRouter>
+      <Routes>
+
+        <Route
+          path="/"
+          element={
+            <ProtectedRoute>
+              <Home />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/drafts"
+          element={
+            <ProtectedRoute>
+              <Drafts />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/drafts/:id"
+          element={
+            <ProtectedRoute>
+              <DraftEditor />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route path="/login" element={<Login />} />
+
+        <Route path="/register" element={<Register />} />
+
+        <Route
+    path="/calendar"
+    element={
+        <ProtectedRoute>
+            <Calendar />
+        </ProtectedRoute>
+    }
+/>
+    <Route
+    path="/dashboard"
+    element={
+        <ProtectedRoute>
+            <Dashboard />
+        </ProtectedRoute>
+    }
+/>
+
+
+      </Routes>
+    </BrowserRouter>
   );
 }
 
