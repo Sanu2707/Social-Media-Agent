@@ -266,7 +266,6 @@ GET /api/publications
 **Sanika Gajarishi**
 
 - GitHub: https://github.com/Sanika-Gajarishi
-
 ---
 
 # License
