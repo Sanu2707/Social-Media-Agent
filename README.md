@@ -55,12 +55,6 @@ The application analyzes articles from URLs, generates summaries, creates platfo
 
 # 🛠 Tech Stack
 
-## Frontend
-- React
-- Vite
-- Axios
-- React Router
-- CSS
 
 ## Backend
 - FastAPI
@@ -69,6 +63,13 @@ The application analyzes articles from URLs, generates summaries, creates platfo
 - Pydantic
 - JWT Authentication
 - Passlib
+
+## Frontend
+- React
+- Vite
+- Axios
+- React Router
+- CSS
 
 ## AI
 - Google Gemini API
@@ -112,7 +113,7 @@ Social-Media-Agent
 ## Clone Repository
 
 ```bash
-git clone https://github.com/Sanu2707/Social-Media-Agent.git
+git clone https://github.com/Sanika-Gajarishi/Social-Media-Agent.git
 
 cd Social-Media-Agent
 ```
@@ -264,7 +265,7 @@ GET /api/publications
 
 **Sanika Gajarishi**
 
-- GitHub: https://github.com/Sanu2707
+- GitHub: https://github.com/Sanika-Gajarishi
 
 ---
 
